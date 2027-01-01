@@ -1,10 +1,10 @@
 
 # CSC 4726 Final Project: Mini Office Server
 
- Name: Hasan Ali Rizvi
- Registration number: 2312322
- Section: C
- N: 322
+- Name: Hasan Ali Rizvi
+- Registration number: 2312322
+- Section: C
+- N: 322
 
 ## setup.sh
 This script sets up my small office. It creates two groups sales322 and hr322, adds two users to each, and makes a folder for each team. Only the team can open its own folder, and only root can open the backup folder. I can run it again without breaking anything.
