@@ -1,0 +1,3 @@
+ls: cannot open directory '/srv/sales322': Permission denied
+total 4
+-rw-rw---- 1 ali322 sales322 33 Jan  1 18:53 target.txt
