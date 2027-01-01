@@ -1,0 +1,2 @@
+30 2 * * * /home/hasan/csc4726-final-2312322/backup.sh sales322
+30 2 * * * /home/hasan/csc4726-final-2312322/backup.sh hr322
